@@ -1,0 +1,45 @@
+body {
+    background-color: #f0f4f8; /* A soft, calming blue-grey */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px;
+}
+
+h1 {
+    color: #2c3e50; /* A professional navy */
+    border-bottom: 3px solid #3498db; /* A bright "foster blue" underline */
+    padding-bottom: 10px;
+}
+#resource-container {
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap; /* This lets cards move to the next line on small screens */
+    gap: 20px;      /* Adds a 20px "social distance" between cards */
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* Adds a soft shadow for depth */
+    transition: transform 0.2s; /* Makes a smooth hover effect */
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Card "pops" up when you hover! */
+}
+
+.btn {
+    display: inline-block;
+    background-color: #3498db;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
