@@ -7,33 +7,38 @@
     <link rel="stylesheet" href="style.css">
   </head>
 <body>
-    <h1>AJ's Foster Resource Hub</h1>
-<p>This is where I'll help families find the support they need.</p>
-<div class="filter-buttons">
-    <button onclick="filterSelection('all')">Show All</button>
-    <button onclick="filterSelection('support')">Support</button>
-    <button onclick="filterSelection('training')">Training</button>
-    <button onclick="filterSelection('legal')">Legal</button>
-</div>
-<section id="resource-container">
-    <div class="card support">
-        <h3>New Parent Support Group</h3>
-        <p>A weekly meetup for foster parents to share advice and community.</p>
-        <a href="#" class="btn">Learn More</a>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#resource-container">Resources</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <header id="home">
+        <h1>AJ's Foster Resource Hub</h1>
+        <p>Providing the foundation for families to thrive.</p>
+    </header>
+
+    <div class="filter-buttons">
+        <button onclick="filterSelection('all')">Show All</button>
+        <button onclick="filterSelection('support')">Support</button>
+        <button onclick="filterSelection('training')">Training</button>
+        <button onclick="filterSelection('legal')">Legal</button>
     </div>
 
-    <div class="card training">
-        <h3>Trauma-Informed Care</h3>
-        <p>A required certification course for specialized foster placements.</p>
-        <a href="#" class="btn">View Course</a>
-    </div>
+    <section id="resource-container">
+        <div class="card support">...</div>
+        <div class="card training">...</div>
+        <div class="card legal">...</div>
+    </section>
 
-    <div class="card legal">
-        <h3>Guardian ad Litem FAQ</h3>
-        <p>Understanding the legal rights of children in the foster system.</p>
-        <a href="#" class="btn">Read More</a>
-    </div>
-</section>
-<script src="app.js"></script>
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form id="contact-form">
+            <input type="text" placeholder="Name">
+            <button type="submit" class="btn">Send</button>
+        </form>
+    </section>
+
+    <script src="app.js"></script>
 </body>
 </html>

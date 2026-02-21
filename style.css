@@ -43,3 +43,39 @@ h1 {
     border-radius: 5px;
     margin-top: 10px;
 }
+/* Makes the navigation bar stick to the top like a header */
+nav {
+    background: #2c3e50;
+    padding: 15px;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Adds space so the sections don't feel crowded */
+section, header {
+    padding: 80px 20px;
+    min-height: 40vh; /* Ensures sections take up a good chunk of the screen */
+    text-align: center;
+}
+
+#contact {
+    background-color: #ecf0f1; /* Light grey to distinguish it from the white body */
+}
+
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 0 auto;
+    gap: 15px;
+}
